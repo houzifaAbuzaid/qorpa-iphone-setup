@@ -13,7 +13,7 @@ iPhone apps can't read your text messages. Instead, Apple's **Shortcuts** app ca
 ## Before you start
 - Install Qorpa from the App Store and **open it once**. Qorpa's actions only appear in Shortcuts after that.
 - Open the **Shortcuts** app (it comes with every iPhone; reinstall it from the App Store if you deleted it).
-- In Shortcuts, search for "Qorpa". You should see **Log bank message**, **Log bank notification** and **Log Apple Pay payment**.
+- In Shortcuts, search for "Qorpa". You should see **Log bank message**, **Log bank notification** and **Log card payment**.
 
 The steps below use the labels of **iOS 27**. On iOS 26, see [iOS 26](#ios-26) at the end.
 
@@ -43,7 +43,7 @@ Why "contains AED" and not the bank's name? In Shortcuts, **Sender** only lists 
 1. **Library › Automation › +** and choose **Wallet**.
 2. Pick the cards you pay with.
 3. Tap **›** and turn **off** **Confirm Before Run**.
-4. Add **Log Apple Pay payment**. Merchant, amount and card are filled in from the payment.
+4. Add **Log card payment**. Merchant, amount and card are filled in from the payment.
 5. Tap **Done**.
 
 ## 3. Bank app alerts (optional)
